@@ -31,3 +31,5 @@ jobs:
           GOOGLE_CREDS_JSON: ${{ secrets.GOOGLE_CREDS_JSON }}
         run: python main.py
 
+
+# keep-alive: коммит, чтобы GitHub не отключил расписание (2026-12-21)
